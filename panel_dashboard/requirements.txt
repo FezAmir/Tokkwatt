@@ -1,0 +1,8 @@
+# Python dependencies for the standalone TokWatt Panel dashboard.
+# Install with: python -m pip install -r requirements.txt
+panel>=1.4,<2
+plotly>=5.20,<8
+pandas>=2.2,<4
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+qrcode[pil]>=7.4,<9
